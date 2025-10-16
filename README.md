@@ -1,20 +1,19 @@
 ## 🛒 Book Store App (React + Redux + Thunk + Tailwind CSS)
 
-A simple and fully functional shopping cart application built with React, Redux (Core), and Tailwind CSS.
-This project demonstrates state management using Redux, including adding products, managing cart items, and real-time stock updates.
+Manage Book Store is a CRUD web application built with React, Redux, and Tailwind CSS, designed to manage book collections efficiently.
+Users can add, update, delete, search, and filter books easily — all while maintaining a clean and responsive UI.
 
 ---
 
-## 🚀 Features
+## 🔑 Key Features
 
-- ➕ **Add new book** dynamically (title, author, thumbnail, price, rating, featured)
-- 🛍️ **Add to cart** — stock decreases automatically
-- ⚡ **Increment / Decrement** product quantity in cart
-- 🚫 **Disable Add to Cart** when product stock runs out
-- 🧮 **Live total & bill summary** (subtotal, total)
-- 🔁 **Stock auto-restores** when items are removed from cart
-- 🏠 **Conditional routing** (Home ↔ Cart) without using React Router
-- 🎨 **Clean responsive UI** built with Tailwind CSS v4
+- ➕ Add new books with title, author, price, rating, and image.
+- ✏️ Edit and update existing book details.
+- ❌ Delete books instantly from the list.
+- 🔍 Search books by title or author.
+- 🌟 Filter books by “All” or “Featured” category.
+- 💾 State management handled using Redux for predictable updates.
+- ⚙️ Future-ready for Redux Thunk integration to handle asynchronous API operations.
 
 ---
 
@@ -26,6 +25,7 @@ This project demonstrates state management using Redux, including adding product
 | **State Management** | Redux React-Redux Redux-Thunk (createStore) |
 | **Styling**          | Tailwind CSS v4                             |
 | **Icons**            | Lucide React                                |
+| **JSON Server**      | Mock backend for API testing                |
 
 ## Redux devtools
 
